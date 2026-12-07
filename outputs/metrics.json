@@ -1,0 +1,35 @@
+{
+  "train": 15000,
+  "validation": 3100,
+  "test_in_scope": 4500,
+  "test_oos": 1000,
+  "results": {
+    "word_tfidf_complement_nb": {
+      "accuracy": 0.8548888888888889,
+      "macro_f1": 0.8522920022525049,
+      "oos_average_precision": 0.6603248464299064,
+      "oos_precision": 0.7577413479052824,
+      "oos_recall": 0.416,
+      "manual_review_fraction": 0.09981818181818182,
+      "accepted_in_scope_accuracy": 0.8717655140828945,
+      "threshold": 0.9910239501787118
+    },
+    "word_char_logistic": {
+      "accuracy": 0.9217777777777778,
+      "macro_f1": 0.920879011400538,
+      "oos_average_precision": 0.8105168294257672,
+      "oos_precision": 0.8474074074074074,
+      "oos_recall": 0.572,
+      "manual_review_fraction": 0.12272727272727273,
+      "accepted_in_scope_accuracy": 0.9360927905390038,
+      "threshold": 0.8579663676790873
+    }
+  },
+  "sources": {
+    "clinc.json": {
+      "url": "https://raw.githubusercontent.com/clinc/oos-eval/828f8093932c8fe6ca7936c3d2e52903b1c523de/data/data_full.json",
+      "sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+      "bytes": 2495390
+    }
+  }
+}

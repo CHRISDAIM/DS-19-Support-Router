@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Portfolio evaluation</title><style>body{font:16px system-ui;max-width:74rem;margin:2rem auto;padding:1rem}pre{white-space:pre-wrap;background:#eef3f7;padding:1rem}</style><h1>Project evaluation</h1><p>See the repository README for metrics, source limitations and operational context.</p><pre>{
+  &quot;train&quot;: 15000,
+  &quot;validation&quot;: 3100,
+  &quot;test_in_scope&quot;: 4500,
+  &quot;test_oos&quot;: 1000,
+  &quot;results&quot;: {
+    &quot;word_tfidf_complement_nb&quot;: {
+      &quot;accuracy&quot;: 0.8548888888888889,
+      &quot;macro_f1&quot;: 0.8522920022525049,
+      &quot;oos_average_precision&quot;: 0.6603248464299064,
+      &quot;oos_precision&quot;: 0.7577413479052824,
+      &quot;oos_recall&quot;: 0.416,
+      &quot;manual_review_fraction&quot;: 0.09981818181818182,
+      &quot;accepted_in_scope_accuracy&quot;: 0.8717655140828945,
+      &quot;threshold&quot;: 0.9910239501787118
+    },
+    &quot;word_char_logistic&quot;: {
+      &quot;accuracy&quot;: 0.9217777777777778,
+      &quot;macro_f1&quot;: 0.920879011400538,
+      &quot;oos_average_precision&quot;: 0.8105168294257672,
+      &quot;oos_precision&quot;: 0.8474074074074074,
+      &quot;oos_recall&quot;: 0.572,
+      &quot;manual_review_fraction&quot;: 0.12272727272727273,
+      &quot;accepted_in_scope_accuracy&quot;: 0.9360927905390038,
+      &quot;threshold&quot;: 0.8579663676790873
+    }
+  },
+  &quot;sources&quot;: {
+    &quot;clinc.json&quot;: {
+      &quot;url&quot;: &quot;https://raw.githubusercontent.com/clinc/oos-eval/828f8093932c8fe6ca7936c3d2e52903b1c523de/data/data_full.json&quot;,
+      &quot;sha256&quot;: &quot;36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0&quot;,
+      &quot;bytes&quot;: 2495390
+    }
+  }
+}</pre></html>
